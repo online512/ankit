@@ -206,6 +206,48 @@ h1{
     </div>
   </div>
 
+  <style>
+.join {
+    display: inline-block;
+    padding: 14px 25px;
+    color: #00ff66;
+    background: #111;
+    border: 2px solid #00ff66;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    animation: lightOnOff 1.2s infinite;
+}
+
+@keyframes lightOnOff {
+    0%, 30% {
+        color: #145c32;
+        border-color: #145c32;
+        box-shadow: none;
+        text-shadow: none;
+    }
+
+    50%, 70% {
+        color: #ffffff;
+        border-color: #00ff66;
+        box-shadow:
+            0 0 5px #00ff66,
+            0 0 15px #00ff66,
+            0 0 30px #00ff66;
+        text-shadow:
+            0 0 5px #00ff66,
+            0 0 15px #00ff66;
+    }
+
+    100% {
+        color: #00ff66;
+        border-color: #00ff66;
+        box-shadow: none;
+        text-shadow: none;
+    }
+}
+</style>
+
   <a class="join"href="https://t.me/+DeudZKWskmUxMjQ1" target="_blank">
     📩 Join Telegram Channel
   </a>
