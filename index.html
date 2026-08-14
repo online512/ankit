@@ -206,47 +206,62 @@ h1{
     </div>
   </div>
 
-  <style>
+<style>
 .join {
     display: inline-block;
     padding: 14px 25px;
-    color: #00ff66;
+    color: #ffd700;
     background: #111;
-    border: 2px solid #00ff66;
+    border: 2px solid #ff9d00;
     border-radius: 10px;
     text-decoration: none;
     font-weight: bold;
-    animation: lightOnOff 1.2s infinite;
+    animation: goldenLight 1.2s infinite alternate;
 }
 
-@keyframes lightOnOff {
-    0%, 30% {
-        color: #145c32;
-        border-color: #145c32;
+@keyframes goldenLight {
+
+    /* Light OFF */
+    0% {
+        color: #7a4a00;
+        border-color: #7a4a00;
         box-shadow: none;
         text-shadow: none;
+        opacity: 0.5;
     }
 
-    50%, 70% {
-        color: #ffffff;
-        border-color: #00ff66;
+    /* Light ON */
+    50% {
+        color: #ffd700;
+        border-color: #ffae00;
         box-shadow:
-            0 0 5px #00ff66,
-            0 0 15px #00ff66,
-            0 0 30px #00ff66;
+            0 0 5px #ffae00,
+            0 0 12px #ff9800,
+            0 0 25px #ff8c00;
         text-shadow:
-            0 0 5px #00ff66,
-            0 0 15px #00ff66;
+            0 0 5px #ffd700,
+            0 0 12px #ffae00,
+            0 0 20px #ff8c00;
+        opacity: 1;
     }
 
+    /* Full Golden Glow */
     100% {
-        color: #00ff66;
-        border-color: #00ff66;
-        box-shadow: none;
-        text-shadow: none;
+        color: #fff3a3;
+        border-color: #ffd000;
+        box-shadow:
+            0 0 8px #ffd000,
+            0 0 20px #ffae00,
+            0 0 40px #ff8c00;
+        text-shadow:
+            0 0 8px #ffd700,
+            0 0 18px #ffae00,
+            0 0 30px #ff8c00;
+        opacity: 1;
     }
 }
 </style>
+
 
   <a class="join"href="https://t.me/+DeudZKWskmUxMjQ1" target="_blank">
     📩 Join Telegram Channel
